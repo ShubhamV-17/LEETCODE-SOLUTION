@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0013-roman-to-integer) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -35,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0645-set-mismatch) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
