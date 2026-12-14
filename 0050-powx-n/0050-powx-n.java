@@ -1,30 +1,21 @@
-
 class Solution {
     public double myPow(double x, int n) {
-
-        long power = n;
-
-        if(power < 0) {
-            return 1.0 / calculate(x, -power);
-        }
-
-        return calculate(x, power);
+        return binaryExp(x, (long) n);
     }
 
-    public double calculate(double x, long n) {
-
-        if(n == 0) {
-            return 1.0;
+    private double binaryExp(double x, long n) {
+        if (n == 0) {
+            return 1;
         }
-
-        double half = calculate(x, n / 2);
-
-        double result = half * half;
-
-        if(n % 2 != 0) {
-            result = result * x;
+       
+        if (n < 0) {
+            return 1.0 / binaryExp(x, -n);
         }
-
-        return result;
+       
+        if (n % 2 == 1) {
+            return x * binaryExp(x * x, (n - 1) / 2);
+        } else {
+            return binaryExp(x * x, n / 2);
+        }
     }
 }
