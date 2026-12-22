@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0016-3sum-closest) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0485-max-consecutive-ones](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0485-max-consecutive-ones) |
@@ -56,11 +57,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0016-3sum-closest) |
 | [0645-set-mismatch](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0016-3sum-closest) |
 | [2396-strictly-palindromic-number](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/2396-strictly-palindromic-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
