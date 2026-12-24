@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 | [0016-3sum-closest](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0016-3sum-closest) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -100,6 +101,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
