@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0672-bulb-switcher-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
