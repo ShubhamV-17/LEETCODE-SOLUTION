@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0485-max-consecutive-ones](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/1929-concatenation-of-array) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0278-first-bad-version](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0278-first-bad-version) |
+| [0704-binary-search](https://github.com/ShubhamV-17/https-github.com-ShubhamV-17-LEETCODE-SOLUTION/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
